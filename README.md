@@ -1,8 +1,8 @@
 # NovaFonts — 157,600+ Crisp SVG & Web Font Icons in 72 Styles
 
-[![Website](https://novafonts.com)
-[![Free Pack](https://novafonts.com)
-[![Pro Pack](https://novafonts.com/pro)
+[Website](https://novafonts.com)
+[Free Pack](https://novafonts.com)
+[Pro Pack](https://novafonts.com/pro)
 
 **NovaFonts** is a precision-engineered 24x24 optical icon library with **72 visual styles**, **18 built-in CSS animations**, **one-click Figma vector copy**, and native **AI Coding Agent (`llms.txt`)** support.
 
