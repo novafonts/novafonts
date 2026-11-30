@@ -13,7 +13,7 @@
 - **Browser Studio Tools:**
   - [Icon Wizard](https://www.novafonts.com/wizard) — Combine base icons with corner badges and export SVG, 512px PNG, or a 5-file **Favicon & App Icon Kit**.
   - [Typography Playground](https://www.novafonts.com/playground) — Test icons side-by-side with custom fonts and optical spacing.
-  - [AI Agent Tools](https://www.novafonts.com/ai) — Connect Cursor, Claude Code, or Windsurf via [`llms.txt`](https://novafonts.com).
+  - [AI Agent Tools](https://www.novafonts.com/ai) — Connect Cursor, Claude Code, or Windsurf via [`llms.txt`](https://www.novafonts.com/llms.txt).
 
 ## Quick Start (CDN & Web Font)
 
