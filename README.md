@@ -8,12 +8,12 @@
 
 ## Highlights
 
-- **Interactive Icon Explorer & 72 Styles:** Browse Classic, Solid, Duotone, Sharp, Pixel, Neon, Chisel, and more at [novafonts.com](https://novafonts.com).
+- **Interactive Icon Explorer & 72 Styles:** Browse Classic, Solid, Duotone, Sharp, Pixel, Neon, Chisel, and more at [novafonts.com](https://www.novafonts.com/styles).
 - **18 Built-in CSS Animations:** Drop in `.ni-beat`, `.ni-spin`, `.ni-bounce`, `.ni-shake`, `.ni-float`, `.ni-jello`, `.ni-swing`, and `.ni-wag` out of the box.
 - **Browser Studio Tools:**
-  - [Icon Wizard](https://novafonts.com) — Combine base icons with corner badges and export SVG, 512px PNG, or a 5-file **Favicon & App Icon Kit**.
-  - [Typography Playground](https://novafonts.com) — Test icons side-by-side with custom fonts and optical spacing.
-  - [AI Agent Tools](https://novafonts.com) — Connect Cursor, Claude Code, or Windsurf via [`llms.txt`](https://novafonts.com).
+  - [Icon Wizard](https://www.novafonts.com/wizard) — Combine base icons with corner badges and export SVG, 512px PNG, or a 5-file **Favicon & App Icon Kit**.
+  - [Typography Playground](https://www.novafonts.com/playground) — Test icons side-by-side with custom fonts and optical spacing.
+  - [AI Agent Tools](https://www.novafonts.com/ai) — Connect Cursor, Claude Code, or Windsurf via [`llms.txt`](https://novafonts.com).
 
 ## Quick Start (CDN & Web Font)
 
