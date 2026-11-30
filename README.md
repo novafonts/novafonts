@@ -20,7 +20,7 @@
 Add the global stylesheet to your `<head>`:
 
 ```html
-<link rel="stylesheet" href="https://novafonts.com" />
+<link rel="stylesheet" href="https://novafonts.com/fonts/novaicons.css" />
 ```
 
 Use any icon with optional built-in animations:
