@@ -20,4 +20,4 @@
 - **Visual Styles:** Outline & Solid vs. **All 72 Styles (228,456+ Variations)** in Pro
 - **Animations & Lottie:** Free icons included vs. **Full Library + Lottie (.json) Export** in Pro
 - **Web Font & React/Vue Kits:** Free subset vs. **Full `.woff2`/`.ttf`/`.css` & Tree-Shakeable `.tsx` Kits** in Pro
-- **Commercial License:** Unlimited projects with zero attribution required (`https://gumroad.com`)
+- **Commercial License:** Unlimited projects with zero attribution required (`https://novafonts.com/pro`)
