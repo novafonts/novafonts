@@ -1,6 +1,6 @@
 # NovaFonts — 228,456+ Vector Icons & Web Font System
 
-[Website](https://novafonts.com) • [Free Pack ($0 MIT)](https://gumroad.com) • [Pro Lifetime ($39)](https://gumroad.com) • [Figma Plugin](https://figma.com)
+[Website](https://novafonts.com) • [Free Pack ($0 MIT)](https://novafonts.gumroad.com/l/freepack) • [Pro Lifetime ($39)](https://novafonts.com/pro) • [Figma Plugin](https://figma.com)
 
 **NovaFonts** is an optical 24×24 vector icon system featuring **3,173+ handcrafted base icons across 72 styles (228,456+ total variations)**, **48 built-in CSS animations**, **Lottie (.json) export**, a **Sub-1KB Custom CSS Subset Builder**, and native **AI Agent (`/llms.txt`)** support.
 
@@ -20,4 +20,4 @@
 - **Visual Styles:** Outline & Solid vs. **All 72 Styles (228,456+ Variations)** in Pro
 - **Animations & Lottie:** Free icons included vs. **Full Library + Lottie (.json) Export** in Pro
 - **Web Font & React/Vue Kits:** Free subset vs. **Full `.woff2`/`.ttf`/`.css` & Tree-Shakeable `.tsx` Kits** in Pro
-- **Commercial License:** Unlimited projects with zero attribution required (`https://novafonts.com/pro`)
+- **Commercial License:** Unlimited projects with zero attribution required [Pro Lifetime ($39)](https://novafonts.com/pro)
